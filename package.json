@@ -69,9 +69,6 @@
     },
     "nodemon": {
       "minimatch": "11.0.12"
-    },
-    "eslint-plugin-import-x": {
-      "minimatch": "11.0.12"
     }
   }
 }
