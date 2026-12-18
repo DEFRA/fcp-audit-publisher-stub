@@ -61,6 +61,13 @@ npm run docker:dev
 
 The application runs on port 3005 by default.
 
+### Code quality checks
+
+After installing the development dependencies, run `npm run check` locally before opening a pull
+request. CI runs the same code quality checks.
+
+Run `npm run docker:test` separately to execute the Docker-based test suite.
+
 ### Testing
 
 Tests **must** be run using Docker as configuration is applied via Docker Compose:
