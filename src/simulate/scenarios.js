@@ -1,14 +1,14 @@
 import * as events from './events.js'
 
-export const singleEvents = {
+const singleEvents = {
   event: [events.event],
   auditEvent: [events.auditEvent],
   socEvent: [events.socEvent]
 }
 
-export const completeStreams = {}
+const completeStreams = {}
 
-export const scenarios = {
+const scenarios = {
   single: singleEvents,
   streams: completeStreams
 }
