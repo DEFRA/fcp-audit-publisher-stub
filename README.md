@@ -20,16 +20,16 @@ The intention of the stub is to support local development and performance testin
 
 When the API is enabled (default for non-production environments) the following endpoints are available:
 
-| Method | Endpoint                          | Description                         |
-|--------|----------------------------------|-------------------------------------|
-| `POST` | `/api/v1/simulate/audit`      | Simulate the publishing of audit messages to FCP Audit |
+| Method | Endpoint                 | Description                                            |
+| ------ | ------------------------ | ------------------------------------------------------ |
+| `POST` | `/api/v1/simulate/audit` | Simulate the publishing of audit messages to FCP Audit |
 
 All `/api/v1/simulate` endpoints accept the following optional query parameters:
 
-| Parameter   | Type    | Description                                                                 |
-|-------------|---------|-----------------------------------------------------------------------------|
-| `scenario`  | String  | The name of a specific scenario to simulate. If not provided all scenarios will be simulated. |
-| `repetitions` | Integer | The number of times to repeat the scenario(s). Default is `1`. |
+| Parameter     | Type    | Description                                                                                   |
+| ------------- | ------- | --------------------------------------------------------------------------------------------- |
+| `scenario`    | String  | The name of a specific scenario to simulate. If not provided all scenarios will be simulated. |
+| `repetitions` | Integer | The number of times to repeat the scenario(s). Default is `1`.                                |
 
 ## Requirements
 
